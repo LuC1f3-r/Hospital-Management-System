@@ -1,0 +1,33 @@
+# Node.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.env
+.env.*
+
+# Build output
+dist/
+build/
+.next/
+out/
+coverage/
+*.tsbuildinfo
+
+# Mac/IDE junk
+.DS_Store
+.idea/
+.vscode/
+*.swp
+
+# Docker
+docker/*.env
+docker/*.log
+
+# Logs
+logs/
+*.log
+
+# Misc
+*.local
